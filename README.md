@@ -80,9 +80,9 @@ jupyter notebook FakeNewsPrediction.ipynb
 - **Balqees Titilope**
 - **Frontend Developer & AI Enthusiast**
 
-Email: titilopebalikis806@gmail.com
-LinkedIn: linkedin.com/in/balikis-titilope
-GitHub: github.com/balikis-titilope
+- Email: titilopebalikis806@gmail.com
+- LinkedIn: linkedin.com/in/balikis-titilope
+- GitHub: github.com/balikis-titilope
 
 
-### If you like this project, don't forget to ⭐ star the repo!
+If you like this project, don't forget to ⭐ star the repo!
